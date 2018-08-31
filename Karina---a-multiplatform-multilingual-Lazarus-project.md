@@ -1,0 +1,1 @@
+This is an example for my article [Lazarus to go — Portable Lazarus](https://medium.com/p/517458bca81f?source=your_stories_page---------------------------). Technical details about using this repository are available in the file README.md. The project is available as source code and compiled (ready to use).
