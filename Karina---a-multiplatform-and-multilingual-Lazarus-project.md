@@ -8,9 +8,11 @@ If you find a compiled version for your system in the directory bin, you can dow
 For the basics, please read the file [CONTRIBUTING.txt](https://github.com/jakobsche/karina/blob/master/CONTRIBUTING.txt). It describes the best known procedure to contribute to this project. All other ways would require that I work more (longer) for not more effect. If it is usefully to you, you can be listed as co-worker or author of your work in the project documentation, for example your name and Website or e-mail address.
 
 ## Contributing changes or extensions to the code
-To start the collaboration execute, what is described in the file CONTRIBUTING.txt!
-
-Then you should get and install the Lazarus IDE with all tools it is depending on. After that you can edit the code or add your new code by using the Lazarus IDE. Your changes should not lead to that the project cannot be compiled. If you have reached that state and are satisfied with your work, push it to your fork an github, then send me a pull request!
+To start the collaboration read, what is described in the file [CONTRIBUTING.txt](https://github.com/jakobsche/karina/blob/master/CONTRIBUTING.txt)! This is a good frame for all possible changes.
+Details for code changes:
+1. Fork [karina](https://github.com/jakobsche/karina) to your GitHub account!
+1. Clone your fork locally!
+Then you should get and install the Lazarus IDE with all tools it is depending on. Clone your fork locally! After that you can edit the code or add your new code by using the Lazarus IDE. Your changes should not lead to that the project cannot be compiled. If you have reached that state and are satisfied with your work, push it to your fork on HitHub, then send me a pull request!
 
 ## Contributing to a translation of the UI
 By experience, best translation is such of a human, who translates from a foreign language, he knows good, to his own language (mother tongue). It is also necessary, that the translator knows, how to run a program on a computer and how this special program is used.
