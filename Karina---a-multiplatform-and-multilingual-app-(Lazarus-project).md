@@ -28,7 +28,7 @@ This is the procedure in short:
 1. If there is no file locale/karina.xy.po of your target language xy in [locale](https://github.com/jakobsche/karina/tree/master/locale), tell me, then wait, until it will be available.
 1. If you have no fork of [karina](https://github.com/jakobsche/karina) in your GitHub account, create it
 1. Clone your fork locally!
-1. Use poedit or a compatible program to translate or edit the trnslation. If there is a Tranlation in English, replace it with your target language. If you prefer to translate from German, translate the msgid value (but don't change it!). Translations have always to be in msgstr.
+1. Use [poedit](https://poedit.net) or a compatible program to translate or edit the trnslation. If there is a Tranlation in English, replace it with your target language. If you prefer to translate from German, translate the msgid value (but don't change it!). Translations have always to be in msgstr.
 1. You can test your translation locally, if you copy the .po file to karina/bin/*/karina/locale/, then run karina/bin/*/karina/karina[.exe] and switch to the language of your choice.
 1. If you are satisfied with your result, push it to your fork on GitHub!
 1. Send me a pull request!
