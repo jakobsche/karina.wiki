@@ -40,7 +40,7 @@ Then continue with [karina](https://github.com/jakobsche/karina) after the follo
 1. Clone your fork locally!
 1. Change to the local clone of karina, and run the make command within the project directory as follows
 1.1. for Windows: 
-> make defaultwin Target_CPU=anycpu Target_OS=anyos 
-1.2. else: 
-> make default Target_CPU=anycpu Target_OS=anyos 
+> make defaultwin Target_CPU=anycpu Target_OS=anyos <
+1.1. else: 
+> make default Target_CPU=anycpu Target_OS=anyos <
 by replacing anycpu and anyos with your target values!
