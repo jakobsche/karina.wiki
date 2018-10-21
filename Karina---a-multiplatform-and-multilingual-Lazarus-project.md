@@ -38,7 +38,8 @@ Before you can do that, you should have a fpc and Lazarus IDE and all other nece
 Then continue with [karina](https://github.com/jakobsche/karina) after the following procedure:
 1. Fork [karina](https://github.com/jakobsche/karina) to your GitHub account!
 1. Clone your fork locally!
-1. Change to the local clone of karina, and run the make command within the project directory as follows
+1. Change to the local clone of karina, and run the make command within the project directory karina as follows
    1. for Windows: `make defaultwin Target_CPU=anycpu Target_OS=anyos`
    1. else: `make default Target_CPU=anycpu Target_OS=anyos`
 by replacing anycpu and anyos with your target values!
+If this fails, you have to examine the messages of make or used tools. If lazbuild has problems, open the project in Lazarus and build it there to find the problems. If it i compiled without problems, lazbuild calls by make should also work.
