@@ -12,10 +12,33 @@ To start the collaboration read, what is described in the file [CONTRIBUTING.txt
 Details for code changes:
 1. Fork [karina](https://github.com/jakobsche/karina) to your GitHub account!
 1. Clone your fork locally!
-Then you should get and install the Lazarus IDE with all tools it is depending on. Clone your fork locally! After that you can edit the code or add your new code by using the Lazarus IDE. Your changes should not lead to that the project cannot be compiled. If you have reached that state and are satisfied with your work, push it to your fork on HitHub, then send me a pull request!
+1. Istall the Lazarus IDE with all tools it depends on! 
+1. Open the project karina.lpi in Lazarus!
+1. Edit code or resources or add your new code or resources! 
+1. Build the project with your changes to verify, that it works!
+1. If you have reached that state and are satisfied with your work, push it to your fork on HitHub!
+1. Send me a pull request!
 
 ## Contributing to a translation of the UI
-By experience, best translation is such of a human, who translates from a foreign language, he knows good, to his own language (mother tongue). It is also necessary, that the translator knows, how to run a program on a computer and how this special program is used.
-The initial UI language - and thus the default language - of this project is German. Nevertheless, it should be no problem to translate it for somebody who understands English, because the English translation is the first, that is updated, when something has changed in the original Language. It is also good to use the English translation as source, if there are passages you cannot or don't want to translate because you are in doubt, whether you would do it good enough. In that case, the English text will be displayed for an untranslated passage. A user might understand it better than a bad translation, and it offers the chance, that another contributor can provide a good translation to your language in future. The only file that has to be edited is the .xy.po file for the target language. If there is no file locale/*.xy.po with xy as the shortcut for your language, tell me, and I will create it for you together with an Item in the Language menu of the app, so that you can test your work always when you will want. The recommended tool to translate a .po file is poedit. It exists for several systems. For some systems exist other compatible editors. Because a .po file is a UTF-8 text file, you could also edit it with karina or another UTF-8 text editor. Every passage of a transslation file has a msgid and a msgstr Value. You must never change the msgid value, because this would remove your translation from the app. Only edit the msgstr value, if it is not a correct translation or you want to suggest a change. After you have made the changes in your fork (or locally to your computer and then pushed to your fork), you can send me a pull request.
+By experience, best translation is such by a human, who translates from a foreign language, he knows good, to his own language (mother tongue). It is also necessary, that the translator has understood, how to run a program on a computer and how this special program is used.
+The initial UI language - and thus  default ltheanguage - of this project is German. Nevertheless, it should be no problem to translate it for somebody who understands English, because the English translation is the first, that is updated, when something has changed in the original language. It is also good to use the English translation as source, if there are passages you cannot or don't want to translate because you are in doubt, whether you would do it good enough. In that case, the English text will be displayed for an untranslated passage. A user might understand it better than a bad translation, and it offers the chance, that another contributor can provide a good translation to your language in future. The only file that has to be edited is the .xy.po file for the target language. If there is no file locale/*.xy.po with xy as the shortcut for your language, tell me, and I will create it for you together with an Item in the Language menu of the app, so that you can test your work always when you will want. The recommended tool to translate a .po file is poedit. It exists for several systems. For some systems exist other compatible editors. Because a .po file is a UTF-8 text file, you could also edit it with karina or another UTF-8 text editor. Every passage of a translation file has a msgid and a msgstr Value. You must never change the msgid value, because this would remove your translation from the app. Only edit the msgstr value, if it is not a correct translation or you want to suggest a change. After you have made the changes in your fork (or locally to your computer and then pushed to your fork), you can send me a pull request.
 
 The prototype UI was made in German, because I'm a German, and it started as a learning project for German beginners. Nevertheless, there is a translation to English, that can be selected via a main menu item containing an usual icon for every available language. If you don't understand German but want to provide a translation to your language, you can copy the file locale/karina.en.po to locale/karina.xy.po and edit locale/karina.xy.po. In that case you have to replace the English texts with text in your language with the shortcut xy.
+This is the procedure in short:
+1. If there is no file locale/karina.xy.po of your target language xy in [locale](https://github.com/jakobsche/karina/tree/master/locale), tell me, then wait, until it will be available.
+1. If you have no fork of [karina](https://github.com/jakobsche/karina) in your GitHub account, create it
+1. Clone your fork locally!
+1. Use poedit or a compatible program to translate or edit the trnslation. If there is a Tranlation in English, replace it with your target language. If you prefer to translate from German, translate the msgid value (but don't change it!). Translations have always to be in msgstr.
+1. You can test your translation locally, if you copy the .po file to karina/bin/*/karina/locale/, then run karina/bin/*/karina/karina[.exe] and switch to the language of your choice.
+1. If you are satisfied with your result, push it to your fork on GitHub!
+1. Send me a pull request!
+
+## Contributing compiled binaries
+Before you can do that, you should have a fpc and Lazarus IDE and all other necessary tools ready to compile for the target system you want to build for. To verify this, you can create and run a small application with Lazarus fpr your target system. Such project is usually loaded and ready to be built, if you open the Lazarus IDE the first time.
+Then continue with [karina](https://github.com/jakobsche/karina) after the following procedure:
+1. Fork [karina](https://github.com/jakobsche/karina) to your GitHub account!
+1. Clone your fork locally!
+1. Change to the local clone of karina, and run the make command within the project directory as follows
+1.1. for Windows: > make defaultwin Target_CPU=anycpu Target_OS=anyos 
+1.2. else: > make default Target_CPU=anycpu Target_OS=anyos 
+by replacing anycpu and anyos with your target values!
