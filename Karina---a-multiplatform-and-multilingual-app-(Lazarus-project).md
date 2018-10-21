@@ -46,3 +46,6 @@ by replacing anycpu and anyos with your target values!
 If this fails, you have to examine the messages of make or used commands. If lazbuild has problems, open the project in Lazarus and try to build it there to find the problems. If it is compiled without problems, lazbuild calls by make should also work.
 If you try to make binaries for a system that requires special things during the make run, you could edit the makefile to include your special rules or create a binary directory manually with your new build. The default project settings for Lazarus build the binary program file in a karina/lib subdirectory. Other necessary files might be there or in the project base directory karina. 
 For example: To run the binary app file within Lazarus (debugging), it is necessary to copy or link the directory karina/locale into the directory lib/$(Target_CPU)-$(Target_OS)/. To get a working binary in the karina/bin tree, you have to copy the directory karina locale to the directory containing the executable app file.
+
+## Contributing graphics
+If you have ideas to improve the design of Karina, you can provide graphical images, that could be used in documentations, as program icon or for further things you want to suggest.
