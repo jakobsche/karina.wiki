@@ -5,7 +5,7 @@ If you find a compiled version for your system in the directory bin, you can dow
 
 # Contibuting
 
-For the basics, please read the file CONTRIBUTING.txt. It describes the best known procedure to contribute to this project. All other ways would require that I work more (longer) for not more effect. If it is usefully to you, you can be listed as co-worker or author of your work in the project documentation, for example your name and Website or e-mail address.
+For the basics, please read the file [CONTRIBUTING.txt](https://github.com/jakobsche/karina/blob/master/CONTRIBUTING.txt). It describes the best known procedure to contribute to this project. All other ways would require that I work more (longer) for not more effect. If it is usefully to you, you can be listed as co-worker or author of your work in the project documentation, for example your name and Website or e-mail address.
 
 ## Contributing changes or extensions to the code
 To start the collaboration execute, what is described in the file CONTRIBUTING.txt!
