@@ -3,7 +3,7 @@
 # Quickstart
 If you find a compiled version for your system in the directory bin, you can download and use it. If there is no version working on your system, you can try to get a Lazarus IDE version for your system from [lazarus-ide.org](https://www.lazarus-ide.org) or another website that offers something compatible, then clone the repository karina, open the project karina.lpi and build (compile) it for your system. After that was successfully, you can make or update the content of the bin directory for your system by executing make within the project's main directory like described in the passage [Contributing compiled binaries](#contributing-compiled-binaries).
 
-# Contibuting
+# Contributing
 
 For the basics, please read the file [CONTRIBUTING.txt](https://github.com/jakobsche/karina/blob/master/CONTRIBUTING.txt). It describes the best known procedure to contribute to this project. All other ways would require that I work more (longer) for not more effect. If it is usefully to you, you can be listed as co-worker or author of your work in the project documentation, for example your name and Website or e-mail address.
 
